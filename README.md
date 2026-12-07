@@ -226,5 +226,3 @@ Register Number: 25PG00072
 **GitHub Repository:**  
 https://github.com/debpriyanka/Big-Data-Ecommerce-PySpark
 
-**Google Colab Notebook:**  
-https://colab.research.google.com/github/debpriyanka/Big-Data-Ecommerce-PySpark/blob/main/Ecommerce_BigData_Analytics_PySpark.ipynb
